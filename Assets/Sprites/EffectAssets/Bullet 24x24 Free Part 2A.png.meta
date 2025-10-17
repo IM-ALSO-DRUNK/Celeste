@@ -1,0 +1,7836 @@
+fileFormatVersion: 2
+guid: 442eb97f7fba4754f94d8deed5a463ed
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 345
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9f2490eee12d464489e304b377b19a8
+      internalID: 315130966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_1
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 340
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddbe6587f1f949c4389dbe924ec5c2e7
+      internalID: 724856173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_2
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 337
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a3219b2e3f00e74a9eabb1735bd1213
+      internalID: 425549196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_3
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 340
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50a6944567f340b4d9fa4f0d04c7d215
+      internalID: -1808392418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_4
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 345
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 760fad0363c0be142b2c75069c63351e
+      internalID: 1639802390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_5
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 340
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe61fbfe63efe4648ba936d87fa6d400
+      internalID: -1364579358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_6
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 337
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1843aa7daa99f204fb7e2aa909b4db68
+      internalID: -954456348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_7
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 340
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 627f1f121e3f6d04caa31463fcdb99d6
+      internalID: -1218500500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_8
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 343
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 288e46fb5bacdf04997994a8c676853d
+      internalID: 116623966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_9
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 344
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1e396f850d85c54695b30a4e4ee5d42
+      internalID: 737345530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_10
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 344
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 017baaa537c1d394ba0c19782909b792
+      internalID: 636656366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_11
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 345
+        width: 40
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6047ef8e2a5bf064c8c644f2cba3a27e
+      internalID: -1820977140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_12
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 345
+        width: 17
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 971f201bff74c7341946ca68afa1ce0e
+      internalID: 221875293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_13
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 344
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d28851e9e11c0514daffb184acf07ed5
+      internalID: 1751416516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_14
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 344
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a26ab1dc31b5904a806623ebecd49ea
+      internalID: 620753477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_15
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 338
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37a61cbd5d38bac4b9219a625de9bd99
+      internalID: 1244213592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_16
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 338
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8cbe4edd4ec6394085e8f5d4a7e9e6f
+      internalID: -1222746976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_17
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 337
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9688f952532f7d84ca0d217b332448e9
+      internalID: 413417839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_18
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 339
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba29ea7594f6c5e4690a91e652bc813f
+      internalID: 810841213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_19
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 346
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c62fd5793049a449ac9c704b9970d34
+      internalID: -1189036246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_20
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 346
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 273e0d86c84943040ae584f9a052abc0
+      internalID: 1976825180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_21
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 339
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 697f94456d3e117499d1baa15f04cc0f
+      internalID: 454968584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_22
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 337
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 856727d5c82e76f4a93671200a9c88cb
+      internalID: -1188897978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_23
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 338
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a5b22b31bdad724784a2615cdcc19b6
+      internalID: 992201719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 314
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 104980992fc91994daaed1a77761dbbc
+      internalID: -1540550991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_25
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 317
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0419aa766fa78f34fa9bda176df7a169
+      internalID: -2063667701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_26
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 315
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68dedeee4ea59074496bc3ed17ba99f0
+      internalID: 606734415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_27
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 314
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 041aef24c5bf29244b3d1a7f1b1109e6
+      internalID: 990745161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_28
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 314
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adae0c9d23aa5564d8c05e566c9b24d9
+      internalID: -2062779121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_29
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 317
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7f456d9f2536e048b0b9b9bb69b746d
+      internalID: -1601244689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_30
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 315
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eac1db103d19e5941b532a55b01c8608
+      internalID: -1771004229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_31
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 314
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22ab206de7daea64eb195e19fef293a2
+      internalID: 291502637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_32
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 315
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f94516798e178242bc41514a0a34f36
+      internalID: 1776074772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_33
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 315
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 867b8c04161a75e4f87121e754b78481
+      internalID: 1142202391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_34
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 315
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c1135f69dd8d324e94107fd035e62e1
+      internalID: -896149662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_35
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 316
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b545b10bce0cf124296ef2e08b30d130
+      internalID: 1010336185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_36
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 316
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 749e4ec8a72e6b348ae164f0836c1e84
+      internalID: 61484217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_37
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 316
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb020ea90278cb94a883e324bcb30931
+      internalID: 1556273781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_38
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 315
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0ecd590dc8f5c348b2dcdeedebda2e5
+      internalID: -1674674634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_39
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 315
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f2d9b78220db7641918002610dae80d
+      internalID: -122346562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_40
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 313
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3460257511f41e54d818d8565c91d0c8
+      internalID: -213625070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_41
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 313
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6fb3bd17d6398be4d84e7afb6335f4bf
+      internalID: 1441563780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_42
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 314
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb2c7f773dbbfab4583f63936e63183d
+      internalID: 1436402488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_43
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 314
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a55f7bcabab8b284d8f2e63385aee0dc
+      internalID: -393827952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_44
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 314
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 551196c4365446243bb1d71e1518491f
+      internalID: -936856140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_45
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 314
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9149ff8715b32e8469290477b2af2da0
+      internalID: 1965150657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_46
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 314
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd2039397900e354d9fd0fef5466ddcf
+      internalID: 1363483152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_47
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 313
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d65c6723719a41e47b823ae01f3e0cda
+      internalID: -1039218932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_48
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 292
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91b8c387251701941b6cea30ce7d390f
+      internalID: -1213664962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_49
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 293
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20db48b9bfee6e544a6a9d7171798c8b
+      internalID: -494737886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_50
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 295
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13c3e4e99d72f3a4586fa2df2f45d651
+      internalID: -844329361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_51
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 296
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bbb01b96e0ae44b4d8aa99fdf6d6c34e
+      internalID: 2038005279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_52
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 298
+        width: 15
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 317509b4ebf177644b9a21d01c555d10
+      internalID: -284752564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_53
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 296
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eff87eca570ed18439f5827d3cd42472
+      internalID: 786568919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_54
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 295
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 964ae872b37165042860759823ad2e24
+      internalID: -852588618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_55
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 293
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8116e86fa9459ea4ba93be4cf4b6035d
+      internalID: -327074926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_56
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 292
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23e6738138e1fa241bcde215b9da8d2f
+      internalID: 1813804783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_57
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 292
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0059c2a97a63e594e87769f0f95e752f
+      internalID: -741879058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_58
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 293
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09f5b59917dc5a74aa038dbe12827410
+      internalID: -2107553926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_59
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 293
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6fc812658773ec4d85d14bc7270f76a
+      internalID: 1062810261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_60
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 293
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 888b8c8d95dbea44aabf0b79b228899e
+      internalID: 742644032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_61
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 293
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e3895a148a74e04c94711a2b4d9659e
+      internalID: 1156888045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_62
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 293
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2d7c4ffb064b494f97cff52fe482f49
+      internalID: 142484097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_63
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 293
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f64e810800672f4889ca82a18d8d4fe
+      internalID: -581743471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_64
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 294
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bd8dfc3a95dbc94aa88263f9b90cb50
+      internalID: 364694884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_65
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 293
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adc47d83945533043b7abf3756826858
+      internalID: 1584288217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_66
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 292
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ca01f4e52ddc11448bdc7d517694b96
+      internalID: -310188144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_67
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 294
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f759dd81bf2e3cf439586d16216ef1ae
+      internalID: 47630637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_68
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 294
+        width: 37
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 499d2ca8662492842a5281e2fea7943d
+      internalID: 1165971223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_69
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 292
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1180999f4a9066d439d84ca82ce415d6
+      internalID: -838711044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_70
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 293
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81df172e9ccc38b49b9fba5437717daa
+      internalID: 182502215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_71
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 269
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4933d01679d4cd7478d20eea2632d670
+      internalID: -1870259118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_72
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 270
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8bfa72177e98e694cb070d2135c033ea
+      internalID: 171633296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_73
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 272
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c9913d8ff59c4546966bf82ce85c699
+      internalID: -1769152906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_74
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 273
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca929c731b67e7d468c7f8db44adab35
+      internalID: -1256818137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_75
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 274
+        width: 11
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c969a5b7df9b284caf82651ac775351
+      internalID: 686871647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_76
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 273
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25933cc143f5d944f9ac78b5fff21ddc
+      internalID: -481014214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_77
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 272
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d48cdd75f45f994468219a3c6b4317a8
+      internalID: -1785011202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_78
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 270
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d90027ca92be4ce42806114b7017c062
+      internalID: -544745619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_79
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 269
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b416ff3168f86a546b30229f1524c87a
+      internalID: -1476970250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_80
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 270
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73cfc3c6284f1cc48b648b0c726d9405
+      internalID: -715039730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_81
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 272
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6b2adefb5d70c741aff5c700443c4e2
+      internalID: -2101610316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_82
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 273
+        width: 38
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4516770d8e27d474682dc9df74c05f8c
+      internalID: -41092427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_83
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 273
+        width: 14
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e34cfa7202ce66d42b745cecaf558d59
+      internalID: -1445781194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_84
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 272
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cc5ddd215859a1499bb0e9d0fc1fa88
+      internalID: 1951172235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_85
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 270
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e219712ee7c918746a5f20c5cda76d3c
+      internalID: -1143411190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_86
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 266
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6f6d2ac0fad5844cbaaa4373952050a
+      internalID: 1259056461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_87
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 267
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39230a56fefc641498f4c64d6168c3d2
+      internalID: -1644141461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_88
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 267
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33908f142bfa0e24cb28c8f36934b43c
+      internalID: -1078800465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_89
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 268
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a6091c7caecb974ca04adc2a5f8c51d
+      internalID: -755566373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_90
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 268
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84f6178dccc52dd4095527dbc5559411
+      internalID: 1947866600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_91
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 268
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee5547b4c3a275742a24877d4dd27e48
+      internalID: 1418311764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_92
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 267
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12ec21f1223b4fe469f24fb515ac7301
+      internalID: 1271468544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_93
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 267
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a0384e6fa7a7b73428626cd27add9c2d
+      internalID: 1471121397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_94
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 248
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ebc6bb01e532144289403892e56f536
+      internalID: 1867027340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_95
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 249
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6fb6886d745a404394cb75aa716afa1
+      internalID: -1994713761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_96
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 249
+        width: 19
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63e363aa1f9ae654f807c68bfd1d74d5
+      internalID: 219649347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_97
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 250
+        width: 42
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e642ed5acfc7f84b8772a23c5ec19ee
+      internalID: -1106601876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_98
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 250
+        width: 18
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88e1daecc8bfc7c4ab24d3762367c1b5
+      internalID: 1070783460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_99
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 249
+        width: 19
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2000650b1651784fa14e10837811542
+      internalID: 1334647735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_100
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 249
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de20e29cd28b0414d8669866ca77309f
+      internalID: 1721548329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_101
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 246
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 224591bd14df6d64884155816dd95c79
+      internalID: -1079093219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_102
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 246
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49690f8bddeb27842bfe821d7d9dc59f
+      internalID: -1539854820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_103
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 246
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe4e1207c1524e3408a2a685049693ed
+      internalID: 1687191511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_104
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 247
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6490483beed9d914cb117fd816c78af5
+      internalID: -221202483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_105
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 247
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c83ac3214cd98a5488e11a7af9bc8ffb
+      internalID: 2117277999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_106
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 247
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 455d539a9d8b82f4c9504c62d84575e0
+      internalID: 251382444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_107
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 247
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cfb1e734892e52499e97642f8040597
+      internalID: -2082873609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_108
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 247
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d86b62f0075b74446870d92c13b41fbc
+      internalID: -1089846890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_109
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 244
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4bf328ce21a709449c84132103521e0
+      internalID: 754802503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_110
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 244
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58ceb7a327c61244c94d82c08d768af5
+      internalID: -839070889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_111
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 244
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dd990aa575529c44ae11ab6e3a0e1e3
+      internalID: 1076183482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_112
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 244
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dce2853ac2175624895acbf67e61c78e
+      internalID: 1872611874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_113
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 243
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 746ac982f9811874e973f348f7ead669
+      internalID: 1880875613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_114
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 243
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d690735934d59ef4b9c49ad53c418210
+      internalID: -811954234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_115
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 243
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 086dce300f7aca548a4f81fc3fe3fac6
+      internalID: 1487567819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_116
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 244
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b157456f6d5201b479fa0257b1cc9372
+      internalID: -896141599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_117
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 225
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d085aa8dc7b44145ac19d80f0084740
+      internalID: -769444187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_118
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 704b4586394d48e4ebd6f86ff6c58468
+      internalID: 925213297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_119
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 217
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce70b3f466dc99549980bab4f1ef72b2
+      internalID: -1493102256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_120
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58cb1cbec29a4d6468baec061f2626eb
+      internalID: 1235611186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_121
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 225
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb4f8b21d104fa644951abdd0dcc5583
+      internalID: -1417969722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_122
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6347ca74360f6ca42ab0a54b37faf942
+      internalID: -1400408916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_123
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 217
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0c57393df8fa644c9735f7864cb8be2
+      internalID: 1534910833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_124
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 220
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb333481ca173ef4799263bf1f033019
+      internalID: 742635461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_125
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 223
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf88521ac00431f499dd16f87f7946b8
+      internalID: -394112014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_126
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 224
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e86b1365eca885f4597742855389974b
+      internalID: -1823566052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_127
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 224
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d552077b296400346b04cfb680d349f1
+      internalID: 1780173901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_128
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 225
+        width: 40
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47b93775b7b849e438a820ce5fcb77f7
+      internalID: -683857627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_129
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 225
+        width: 17
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 706cd02b7f312fd4db4bf0842c078e7f
+      internalID: -1412992049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_130
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 224
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9850c74e9156a749b8e85e766bedf4f
+      internalID: -1230811193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_131
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 224
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37b1998469cfab942bfcd0c0eaba5bcc
+      internalID: 2108776925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_132
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 218
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76bb90e86eb56ce428d4b9ed08bfd6a7
+      internalID: 826160767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_133
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 218
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e3f3cf0ceb823046bfc62c58585890e
+      internalID: 1014844302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_134
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 217
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e902222b998025446bb1fc0b718d911a
+      internalID: 2023540086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_135
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 219
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbe2c1c263c426f42a0b35f5e8ca5ec8
+      internalID: 687015747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_136
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 226
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65f6eb049400e7745a6cb4adf5a11d66
+      internalID: -1570175767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_137
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 226
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebd7509ab07f88147a8278f2429186a5
+      internalID: 8848434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_138
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 219
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3d76de4058fc214a86e90a7f069422c
+      internalID: 101393121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_139
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 217
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0441068981421fb4f8f32a0c52a78070
+      internalID: 637662510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_140
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 218
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3eda4f92c53d3d84ba95f5c709591125
+      internalID: 452743348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_141
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 194
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd8369c5c758e424fbc680b5d642cdc9
+      internalID: 61397067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_142
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 197
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ce02ee7db5e3d947b80379e1b7fffb3
+      internalID: 817862955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_143
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 195
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e762c0d5a0a91742809dd676adecf6b
+      internalID: -1824492785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_144
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 194
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b07fc3ba576d04e4ea56896df390897e
+      internalID: -1230517549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_145
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 194
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 227dc004c77f5bf4685a71ec65084783
+      internalID: -2077583170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_146
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 197
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddf8d449290c66a429d528bbcfd1f2bf
+      internalID: 720121189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_147
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 195
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 595341adbe151e445940d38bc97e9063
+      internalID: -993710105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_148
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 194
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0779abcc65b8b74418c04d0fe7bd74f0
+      internalID: -738252643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_149
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 195
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8454565f3ae3b347ba68bad04716f58
+      internalID: 1329056790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_150
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 195
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59e4f02c0c41c0a4797cae8be97e0a2b
+      internalID: -258335844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_151
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 195
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a30d815212fed43478c4d32b5eb86f02
+      internalID: -1049682411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_152
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 196
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5af80b00910f39147ba9beabd20cfa29
+      internalID: 2127124686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_153
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 196
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbcb2d4137244864089bab711cb8c62e
+      internalID: 1180152763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_154
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 196
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 705681c4edb77864f94739aefbeb39fe
+      internalID: 1280386681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_155
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 195
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b680f9ed8c7198746a23020b33a0b2e3
+      internalID: -726210422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_156
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 195
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c92dd31e176e8449b5ceeed64e8f97e
+      internalID: 43304595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_157
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 193
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31f0a453a2cb13941ae22ee0b17586f3
+      internalID: -1304558941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_158
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 193
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 589a6a346a864e448a6d6612e4e93c7c
+      internalID: 653178041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_159
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 194
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3acb265b34bc5949991f821698e0881
+      internalID: 1215747644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_160
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 194
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 852d19ebfc3d49e4da65e1d8a9011fcd
+      internalID: 523007156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_161
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 194
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f038fe98eef3e88488868d3cecb91dbc
+      internalID: -1304857725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_162
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 194
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d15c34768261fcc499a483927a03b05e
+      internalID: -1471680237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_163
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 194
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7550c59491801544f8cd9a94b724724a
+      internalID: -112566790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_164
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 193
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cf1b8e9d8db10c459577c45116919bc
+      internalID: -1678489611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_165
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 172
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b17a3c8a8a360bf489d055841223abe1
+      internalID: -1693232810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_166
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 173
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 302c1fd48febcc84e9ab2c5413e398dd
+      internalID: -1554658088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_167
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 175
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18a08ec04a7bf99419116a65a6d91d55
+      internalID: -347971618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_168
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 176
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7370eaf74142f9240962fd8d4b841530
+      internalID: 250930131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_169
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 178
+        width: 15
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf6f4e0c62d73624e902984e3cf7421f
+      internalID: 637131919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_170
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 176
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0dc8ae0f822d9540a618a915d1471d3
+      internalID: -2122884957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_171
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 175
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af0675d4134add24fbd289df5b31014b
+      internalID: 1678387469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_172
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 173
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6733c82354a8bd94ab26cb7de7b8268a
+      internalID: 1560001151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_173
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 172
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6afc2597ba461bf4aa5ed276daf2d576
+      internalID: -1205237502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_174
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 172
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15fb5c5367d580b48971edd1a46691ec
+      internalID: 2078252865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_175
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 173
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f7833a22733db64db4132b95f5e8ac0
+      internalID: -1492665139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_176
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 173
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 296a714ce79a96244afe8e9228c9fedf
+      internalID: 637516706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_177
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 173
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61d02dc1e9d7aab46a7444ecc4f4d551
+      internalID: 717745826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_178
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 173
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cdea6fa0dc8c6d428c14b37a35a396c
+      internalID: 1880118533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_179
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 173
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 088de09cc4ba3dd46b59ffb6b3ad774d
+      internalID: -1006749479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_180
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 173
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7836da7f864cb1748ba02efb5dda4a9b
+      internalID: 1311875510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_181
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 174
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a79c1418a2260e444b906c383d846e59
+      internalID: -1071845937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_182
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 173
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7907b1e29efea749890e00fa5b253fe
+      internalID: -1590110253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_183
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 172
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86a37d7ad30428249b8cf10f43d1976b
+      internalID: -110422244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_184
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 174
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a1f6af90e2aaa449b2f41fddf713512
+      internalID: 1805827672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_185
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 174
+        width: 37
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa39e012c767cbf43be8b633510c54e0
+      internalID: 1154960949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_186
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 172
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bce0a5120b0a9f2488d8528e60b9fc09
+      internalID: -984000327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_187
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 173
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb9c86d08b1b9924081e365c920ae7b5
+      internalID: 1425782902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_188
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 149
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b3818b47d87e4646b5bff1b1dc25293
+      internalID: 1701096297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_189
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 150
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee01ed60482cf5b45bdb14532d7289fb
+      internalID: 413555201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_190
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 152
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3ffc240977c18c4f8c19568da211b9d
+      internalID: -1786656949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_191
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 153
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff0bc01b4c2bc9448cafee2d858c054
+      internalID: -1791140063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_192
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 154
+        width: 11
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61ac9af6b31904c459afb1cdbdbcd886
+      internalID: -313212481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_193
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 153
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 424d6b9536c30564fad68dc426eb7818
+      internalID: 111445110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_194
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 152
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f6a50888eb1a55439722573f1722304
+      internalID: 710028699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_195
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 150
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 419869eea90a69e4eaaac194f30728f5
+      internalID: -218666057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_196
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 149
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6371bd53dada1e048984985b6e1c9b52
+      internalID: 693149509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_197
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 150
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6860dcd972d58d4084de4de4b5e6178
+      internalID: -1406988348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_198
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 152
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d7563d4364bf9b489738fcc51e306a8
+      internalID: 430388366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_199
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 153
+        width: 38
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9929e42d0169049409b8e7fb89b50d95
+      internalID: -527181739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_200
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 153
+        width: 14
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2815e09a1c919bb47a114c7500b50586
+      internalID: 1825808728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_201
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 152
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed00fc3d28014de40a97704ba6b5541c
+      internalID: 2108425006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_202
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 150
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56e8dd120536c2448a8d855495e17360
+      internalID: -866755384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_203
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 146
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c97d78a1030bd0c4e91cfc5ec347acd7
+      internalID: 817238070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_204
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 147
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4359ced136a3e14a8e3056e87679444
+      internalID: -1474880718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_205
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 147
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f086a0a34e17264ba0b97a66b17c1d5
+      internalID: 671501083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_206
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 148
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ce101431d4fdb74cb793d902b176fcd
+      internalID: 1635403732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_207
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 148
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45e4625c33cad204b8a6c8532514c9e2
+      internalID: 1826709330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_208
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 148
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb3ee28695db76f4ba8f1effbf259314
+      internalID: 42484090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_209
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 147
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f793f9bb3472dd94cb4256cda5890545
+      internalID: -1207142522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_210
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 147
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bfcede1bdeb3555479d479b59cf264cc
+      internalID: 865812304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_211
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db12c81ac3ec35f40b57dc70ce459aa5
+      internalID: -1050148623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_212
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 129
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34c75e469d490914d85066de76feecbc
+      internalID: 2057478216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_213
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 129
+        width: 19
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16a54a1fd85e66f4da5b77f58d257886
+      internalID: 1211082801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_214
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 130
+        width: 42
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33fcb0e1a9f9bff4993b23033f9486af
+      internalID: 1869132675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_215
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 130
+        width: 18
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b49116053e63d764e8784efc9866c8da
+      internalID: -1910314749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_216
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 129
+        width: 19
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6adcefb9ac1e98440ba3b61547a4dcde
+      internalID: 202106592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_217
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 129
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a85d856d20c1b3e4daa0fc7aaa73b910
+      internalID: 1717127907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_218
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 126
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3cd7d0111694f9438b0c6a956d99fdd
+      internalID: 391183447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_219
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 126
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c2182a7247fcfd4e8d51f0c1d4cb5fe
+      internalID: -1222899056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_220
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 126
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df4cb900402d05647b74552789ebaca5
+      internalID: 291092398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_221
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 127
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc5691103ed3608438087ebf8b08a2eb
+      internalID: 1349415563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_222
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 127
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa97bae836f2abe4080d42d13c1458a0
+      internalID: -323578326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_223
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 127
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 305d5ac8db873b24eb6da08cf122547a
+      internalID: 1510853347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_224
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 127
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e511be7a792c8564db480dea4bf595c4
+      internalID: -1451059948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_225
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 127
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f5090ade9327ed4398f2cf0c4482912
+      internalID: -1678711850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_226
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 124
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 806cb17698c953e4c95dce6fcb498eee
+      internalID: -29051263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_227
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 124
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69c2aa6f761a27843a9bb04ff67eca95
+      internalID: 411166369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_228
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 124
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8304de69dfbff5841816c1fe32cc60ed
+      internalID: -119181757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_229
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 124
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d614a1aa79ab62648a0288a701b47255
+      internalID: -1036189242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_230
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 123
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebc1c0d5317f5c843a3ada9cfa6b422e
+      internalID: -1842095291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_231
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 123
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b42d92e9356d5d40b61bcda202a4fe3
+      internalID: 945574075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_232
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 123
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eba5778cec54db9418251d67ad37f2c4
+      internalID: -1922315153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_233
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 124
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6d526f39dd85674187cf5ecd6f933a3
+      internalID: 1594739504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_234
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 105
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6729f33df174bf748b0ccf78769b97d2
+      internalID: -472754250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_235
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 100
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d64246463c7dd841baed9444440ef73
+      internalID: -965322629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_236
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 97
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cda65a0c07abc224e8f8b54d33462499
+      internalID: 2040686729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_237
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 100
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1767ba284b23734885ad02eb1c5fdf1
+      internalID: 10491626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_238
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 105
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c750040009efc3241b34938380333394
+      internalID: 540684657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_239
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 100
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cf5942ff45b3804b84517c9ba388336
+      internalID: -1818588532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_240
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 97
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 662e7f23e3b2c684a9bafb34ccd47706
+      internalID: -1242535154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_241
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 100
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a989816a6e0448d4b86a28cd19805f6e
+      internalID: -1524381582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_242
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 103
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2195202c14d2e734dacd571ee471de23
+      internalID: 1467402452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_243
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 104
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 797ce4b3bcc5b0c44bd7c4497dd9a9b7
+      internalID: -896050157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_244
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 104
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee8ff15c15ea9ed48a43a108c06027e6
+      internalID: -972011365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_245
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 105
+        width: 40
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e029e17c3d0ae04a81d26abf3949f62
+      internalID: -12307692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_246
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 105
+        width: 17
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b97de7e75def264cb39cfe7b373cade
+      internalID: 834204704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_247
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 104
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65cb5a2e4c968aa45afda31dd3e480b4
+      internalID: 1266643894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_248
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 104
+        width: 18
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d473e3ce9bc54df46939efd876efb452
+      internalID: -1559931351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_249
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 98
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a19ae1a0152f35e4eba33d2145b3521d
+      internalID: -1310948207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_250
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 98
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c1c0be6501a2204d94cfc7fcf444b8f
+      internalID: 466099957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_251
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 97
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5722d5c80da020645b3554c4a0b431f4
+      internalID: -755986126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_252
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 99
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 270e9933b419155488ec71dfa2be3202
+      internalID: -2014427541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_253
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 106
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 560ea3a979cccb248b9bd9ad83f08df3
+      internalID: -380160906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_254
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 106
+        width: 10
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3186d6a65c9e1734bb17e15d386998f1
+      internalID: 715737598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_255
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 99
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e217df2c47aec849ba3e671dc456390
+      internalID: 1899963975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_256
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 97
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1340fe664fc2c2b4da81305e7a403d4e
+      internalID: -1023627041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_257
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 98
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eadfdb9b95326dd4aaf67c1bae43f21e
+      internalID: 1272195903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_258
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 74
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 767253db9a35b874388167e20c2bd21d
+      internalID: 237631509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_259
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 77
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a83b38d88a01cca4aba7fe6e2f3c44e1
+      internalID: -42322742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_260
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 75
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 607fd9fea9e3b074f8021e9f3137660b
+      internalID: 23938396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_261
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 74
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78f5093abaa4b534487647c1ff4ad1b7
+      internalID: -1580956453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_262
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 74
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7456347d834c35439ef9ca12123562c
+      internalID: 340689492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_263
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 77
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2dd1d7a2432f17146ae0524c530e4258
+      internalID: -314660075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_264
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 75
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb337faab092e904ab9e4cb00ca12050
+      internalID: -1663343482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_265
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 74
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ac082afdaeec9cf4bac27b99dc469e97
+      internalID: 280205706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_266
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44aec383c5ecfb84fa07296d7b1ad12f
+      internalID: -1355684788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_267
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2453c3e69c4a304448bcdd23a6b4ea02
+      internalID: 2041832509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_268
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 75
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef16e29082cdbd5469b88cb6f5413afe
+      internalID: 1312237887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_269
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 76
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a398ab69be841f64ca8e23485025fd1d
+      internalID: 1416322256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_270
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 76
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bd02bb50f6792341bdb96fbf4f782c9
+      internalID: 267744375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_271
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 76
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ae4272233d6b6246bf2c20dd5506d8d
+      internalID: 599868318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_272
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 75
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f868e673344601d4d96275027a959058
+      internalID: 1219728990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_273
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 75
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3cb22aa644cf945469c6eaf14b42f0e8
+      internalID: 1756537769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_274
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 73
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84f2548742ba9954a9363849e141d92e
+      internalID: -696558384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_275
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 73
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8950df769a62b444cbe18e0bff9bf621
+      internalID: -960770286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_276
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 74
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4ca7e3aa5e02434b921beb0e9f3f356
+      internalID: -1221759515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_277
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 74
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 145a8ee93b26fe747913f2efa99f5fc4
+      internalID: -2118762201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_278
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 74
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce9c647fed1ef8a49b7f7dbb3ae767fa
+      internalID: 1615003140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_279
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 74
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b23fe690248ca0e46a50905c368322e9
+      internalID: 1932887424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_280
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 74
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb32e62c8eead4140b479a60f88ff146
+      internalID: 2052376027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_281
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 73
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb5775bb566537544aabfead11cc5f08
+      internalID: 1631278764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_282
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 52
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5007d5358f456be46bc97edef0637cf6
+      internalID: 295540792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_283
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 53
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edb9a227a921047498dc6973094fa624
+      internalID: -1044985231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_284
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 55
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10d28ff7d0f700740a243a0464e99e20
+      internalID: -1402536730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_285
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 56
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 757d10faba1f4b346af2a6d160c0866a
+      internalID: 1848331432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_286
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 58
+        width: 15
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c4058873652e47841bec352f89cc305a
+      internalID: -757554161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_287
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 56
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a95c27b24617f54aaafb41a5ceed4f9
+      internalID: -494208052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_288
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 55
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d5e469748abf0042b065721af776e51
+      internalID: 1189181892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_289
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 53
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f1bf1e972739a5a41a7d7915b30dd999
+      internalID: 516701543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_290
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 52
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c46a4c5275a57354399c4739b1c2d474
+      internalID: -1844203401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_291
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 52
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9fcdcfec1122307448d966fc4b47e655
+      internalID: 557554196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_292
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 53
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4aea0d91082a64747bb9210901adcee6
+      internalID: 947761479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_293
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 53
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 031ba852f090dc449b2119703f6b7750
+      internalID: 1375063089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_294
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 53
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ac8c748eeedf4048b54c711948607fe
+      internalID: 1224235839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_295
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 53
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa02d7b7be6d65f4492e27e42026c3f3
+      internalID: 1165931342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_296
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 53
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d123f816790b60f4bb3d58e3ecbbbaf7
+      internalID: 1020743431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_297
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 53
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2e4e5ce0babdf694082093a7d96115f8
+      internalID: -425425692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_298
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 54
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd03b377610ac8749853013a6296b280
+      internalID: 1267579844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_299
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 53
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b84eade7741b058448442fbe216a42bb
+      internalID: -130023250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_300
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 52
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ab6e8019a1aefd4fa59c2e12b307626
+      internalID: 1404094057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_301
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 54
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1749f9fb221ecdc439da81b9af0c0e02
+      internalID: -1539337862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_302
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 54
+        width: 37
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bae9db1231d39cd45b5b4524d206ecab
+      internalID: -334681912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_303
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 52
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 626fa65a025ec7c4db8b8b44fd2f1ddc
+      internalID: -698677232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_304
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 53
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5f70bde4bc8ad94890106f9e68bfdf3
+      internalID: 2085061264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_305
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 29
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0797baf57c6b5834a96d69bca8c764b3
+      internalID: 667062487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_306
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 30
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 495dfd7fb3466524291002ad511d3135
+      internalID: 1106928056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_307
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 32
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9798ea9b5f6bed94095756e511811e37
+      internalID: 1171743121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_308
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 33
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b975bb7268bd24468951150bc0b151b
+      internalID: -161504192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_309
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 34
+        width: 11
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83fb212a65f8b0c489ff65610853eaf2
+      internalID: 1245604694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_310
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 33
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a36741c88f14e1f4d8afdfd47acf4f9c
+      internalID: 1774681828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_311
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 32
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7907db9a3cb2b0740ab2b2e495c90812
+      internalID: -1019922415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_312
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 30
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 415237222af90e3449a73084b834072b
+      internalID: -447325639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_313
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 29
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d73f4d124382c040a37c6efdb009ef8
+      internalID: 14463392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_314
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 30
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d079b8025c877904898ccab68b6c36c7
+      internalID: -2053431892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_315
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 32
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 744f79ceda0c4af47b7416ba6190ac44
+      internalID: -1308773789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_316
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 33
+        width: 38
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f174be4a89e362d49b2a122b60725325
+      internalID: 1679430328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_317
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 33
+        width: 14
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e4c2765b5ece084f8441d42b76b715d
+      internalID: 1219737118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_318
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 32
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16112d71a5f3445429d6ca38cf9a932f
+      internalID: -1423977095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_319
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 30
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02287d3d8cc6abe40aca389b75160841
+      internalID: -1522682209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_320
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 26
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec91e74e5a77feb4590e124ce777eb36
+      internalID: -17885628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_321
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 27
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 934e956140253e348b39d2b089279b43
+      internalID: -358031415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_322
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 27
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f943c0fe21595f7479a9275450b63375
+      internalID: 11051223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_323
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 28
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02ce2a46d1cb65546b1f73d0c76bb52f
+      internalID: 414666783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_324
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 28
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97e0de8a1086cde48b49678e4e959157
+      internalID: -289865448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_325
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 28
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ecbdf957e5c5f645b3831e2175183c6
+      internalID: -80207564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_326
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 27
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff94c5d9876eddf4e86fcd44e0a9f360
+      internalID: -321378557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_327
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 27
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7cfec3ac7345904b8dd8ae858da3c8d
+      internalID: -2096826368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_328
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8
+        width: 20
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa9349181a6652b4689c7403e64c9a42
+      internalID: 1829610946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_329
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 9
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 101376140a4b957438072482e9345de5
+      internalID: 414826076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_330
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 9
+        width: 19
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 804316fca51263b4b95f3cc9868d3fdf
+      internalID: 1627600181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_331
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 10
+        width: 42
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 466bd030b0682774899f0fb72e21a043
+      internalID: -241951891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_332
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 10
+        width: 18
+        height: 4
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eb3dcf495812e442b4d4919ffc4cc76
+      internalID: -2042671602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_333
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 9
+        width: 19
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f314837aec1dd9d42a00a8f11bb07ee5
+      internalID: -321361650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_334
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 9
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20a3bb8645603ff45b92b8cbd1c65d1a
+      internalID: 3209722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_335
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 6
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d262dc6ee6279e45af4b0ef3b877020
+      internalID: 847141753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_336
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 6
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ebe63a87ba6a7444a6418e90d00e2c7
+      internalID: 1565384121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_337
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 6
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6647496e0832ad4288117b4d208e514
+      internalID: 1340870498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_338
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 7
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5fc0e8bfef6dce43a5052f991de23cc
+      internalID: -427426707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_339
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 7
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f1435e45c60fa74d9e19fb0cdcaa14b
+      internalID: 637801093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_340
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 7
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 580e1e88ff86cf149aca95990676b304
+      internalID: 930818083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_341
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 7
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a96269ab7feac34d86c6638a239c7b1
+      internalID: -1588964999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_342
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 7
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44271187d61845f4697cb161efdbb467
+      internalID: -355256759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_343
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 4
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adf507c96595a8744bb6fb01959f757b
+      internalID: 213587609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_344
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 4
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 519804f2f5a243744912cf2a0671c7e1
+      internalID: -1127284198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_345
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 4
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12478c73449c8ad40a95037e856249fd
+      internalID: 1312494633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_346
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 4
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23b00a4b4a7ceb142ab5f87057733518
+      internalID: -1345919983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_347
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 3
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b658e6c948fbef74cb5795e2d9b87e59
+      internalID: 872208426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_348
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 3
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f80dfd914912894f8a9d6a3ccd6ea64
+      internalID: -195800769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_349
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 3
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7919f87579b262c43a4889eda4b205b8
+      internalID: 10325161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bullet 24x24 Free Part 2A_350
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 4
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 44eaa393a6f5450469c1793477a041d8
+      internalID: -888797017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Bullet 24x24 Free Part 2A_0: 315130966
+      Bullet 24x24 Free Part 2A_1: 724856173
+      Bullet 24x24 Free Part 2A_10: 636656366
+      Bullet 24x24 Free Part 2A_100: 1721548329
+      Bullet 24x24 Free Part 2A_101: -1079093219
+      Bullet 24x24 Free Part 2A_102: -1539854820
+      Bullet 24x24 Free Part 2A_103: 1687191511
+      Bullet 24x24 Free Part 2A_104: -221202483
+      Bullet 24x24 Free Part 2A_105: 2117277999
+      Bullet 24x24 Free Part 2A_106: 251382444
+      Bullet 24x24 Free Part 2A_107: -2082873609
+      Bullet 24x24 Free Part 2A_108: -1089846890
+      Bullet 24x24 Free Part 2A_109: 754802503
+      Bullet 24x24 Free Part 2A_11: -1820977140
+      Bullet 24x24 Free Part 2A_110: -839070889
+      Bullet 24x24 Free Part 2A_111: 1076183482
+      Bullet 24x24 Free Part 2A_112: 1872611874
+      Bullet 24x24 Free Part 2A_113: 1880875613
+      Bullet 24x24 Free Part 2A_114: -811954234
+      Bullet 24x24 Free Part 2A_115: 1487567819
+      Bullet 24x24 Free Part 2A_116: -896141599
+      Bullet 24x24 Free Part 2A_117: -769444187
+      Bullet 24x24 Free Part 2A_118: 925213297
+      Bullet 24x24 Free Part 2A_119: -1493102256
+      Bullet 24x24 Free Part 2A_12: 221875293
+      Bullet 24x24 Free Part 2A_120: 1235611186
+      Bullet 24x24 Free Part 2A_121: -1417969722
+      Bullet 24x24 Free Part 2A_122: -1400408916
+      Bullet 24x24 Free Part 2A_123: 1534910833
+      Bullet 24x24 Free Part 2A_124: 742635461
+      Bullet 24x24 Free Part 2A_125: -394112014
+      Bullet 24x24 Free Part 2A_126: -1823566052
+      Bullet 24x24 Free Part 2A_127: 1780173901
+      Bullet 24x24 Free Part 2A_128: -683857627
+      Bullet 24x24 Free Part 2A_129: -1412992049
+      Bullet 24x24 Free Part 2A_13: 1751416516
+      Bullet 24x24 Free Part 2A_130: -1230811193
+      Bullet 24x24 Free Part 2A_131: 2108776925
+      Bullet 24x24 Free Part 2A_132: 826160767
+      Bullet 24x24 Free Part 2A_133: 1014844302
+      Bullet 24x24 Free Part 2A_134: 2023540086
+      Bullet 24x24 Free Part 2A_135: 687015747
+      Bullet 24x24 Free Part 2A_136: -1570175767
+      Bullet 24x24 Free Part 2A_137: 8848434
+      Bullet 24x24 Free Part 2A_138: 101393121
+      Bullet 24x24 Free Part 2A_139: 637662510
+      Bullet 24x24 Free Part 2A_14: 620753477
+      Bullet 24x24 Free Part 2A_140: 452743348
+      Bullet 24x24 Free Part 2A_141: 61397067
+      Bullet 24x24 Free Part 2A_142: 817862955
+      Bullet 24x24 Free Part 2A_143: -1824492785
+      Bullet 24x24 Free Part 2A_144: -1230517549
+      Bullet 24x24 Free Part 2A_145: -2077583170
+      Bullet 24x24 Free Part 2A_146: 720121189
+      Bullet 24x24 Free Part 2A_147: -993710105
+      Bullet 24x24 Free Part 2A_148: -738252643
+      Bullet 24x24 Free Part 2A_149: 1329056790
+      Bullet 24x24 Free Part 2A_15: 1244213592
+      Bullet 24x24 Free Part 2A_150: -258335844
+      Bullet 24x24 Free Part 2A_151: -1049682411
+      Bullet 24x24 Free Part 2A_152: 2127124686
+      Bullet 24x24 Free Part 2A_153: 1180152763
+      Bullet 24x24 Free Part 2A_154: 1280386681
+      Bullet 24x24 Free Part 2A_155: -726210422
+      Bullet 24x24 Free Part 2A_156: 43304595
+      Bullet 24x24 Free Part 2A_157: -1304558941
+      Bullet 24x24 Free Part 2A_158: 653178041
+      Bullet 24x24 Free Part 2A_159: 1215747644
+      Bullet 24x24 Free Part 2A_16: -1222746976
+      Bullet 24x24 Free Part 2A_160: 523007156
+      Bullet 24x24 Free Part 2A_161: -1304857725
+      Bullet 24x24 Free Part 2A_162: -1471680237
+      Bullet 24x24 Free Part 2A_163: -112566790
+      Bullet 24x24 Free Part 2A_164: -1678489611
+      Bullet 24x24 Free Part 2A_165: -1693232810
+      Bullet 24x24 Free Part 2A_166: -1554658088
+      Bullet 24x24 Free Part 2A_167: -347971618
+      Bullet 24x24 Free Part 2A_168: 250930131
+      Bullet 24x24 Free Part 2A_169: 637131919
+      Bullet 24x24 Free Part 2A_17: 413417839
+      Bullet 24x24 Free Part 2A_170: -2122884957
+      Bullet 24x24 Free Part 2A_171: 1678387469
+      Bullet 24x24 Free Part 2A_172: 1560001151
+      Bullet 24x24 Free Part 2A_173: -1205237502
+      Bullet 24x24 Free Part 2A_174: 2078252865
+      Bullet 24x24 Free Part 2A_175: -1492665139
+      Bullet 24x24 Free Part 2A_176: 637516706
+      Bullet 24x24 Free Part 2A_177: 717745826
+      Bullet 24x24 Free Part 2A_178: 1880118533
+      Bullet 24x24 Free Part 2A_179: -1006749479
+      Bullet 24x24 Free Part 2A_18: 810841213
+      Bullet 24x24 Free Part 2A_180: 1311875510
+      Bullet 24x24 Free Part 2A_181: -1071845937
+      Bullet 24x24 Free Part 2A_182: -1590110253
+      Bullet 24x24 Free Part 2A_183: -110422244
+      Bullet 24x24 Free Part 2A_184: 1805827672
+      Bullet 24x24 Free Part 2A_185: 1154960949
+      Bullet 24x24 Free Part 2A_186: -984000327
+      Bullet 24x24 Free Part 2A_187: 1425782902
+      Bullet 24x24 Free Part 2A_188: 1701096297
+      Bullet 24x24 Free Part 2A_189: 413555201
+      Bullet 24x24 Free Part 2A_19: -1189036246
+      Bullet 24x24 Free Part 2A_190: -1786656949
+      Bullet 24x24 Free Part 2A_191: -1791140063
+      Bullet 24x24 Free Part 2A_192: -313212481
+      Bullet 24x24 Free Part 2A_193: 111445110
+      Bullet 24x24 Free Part 2A_194: 710028699
+      Bullet 24x24 Free Part 2A_195: -218666057
+      Bullet 24x24 Free Part 2A_196: 693149509
+      Bullet 24x24 Free Part 2A_197: -1406988348
+      Bullet 24x24 Free Part 2A_198: 430388366
+      Bullet 24x24 Free Part 2A_199: -527181739
+      Bullet 24x24 Free Part 2A_2: 425549196
+      Bullet 24x24 Free Part 2A_20: 1976825180
+      Bullet 24x24 Free Part 2A_200: 1825808728
+      Bullet 24x24 Free Part 2A_201: 2108425006
+      Bullet 24x24 Free Part 2A_202: -866755384
+      Bullet 24x24 Free Part 2A_203: 817238070
+      Bullet 24x24 Free Part 2A_204: -1474880718
+      Bullet 24x24 Free Part 2A_205: 671501083
+      Bullet 24x24 Free Part 2A_206: 1635403732
+      Bullet 24x24 Free Part 2A_207: 1826709330
+      Bullet 24x24 Free Part 2A_208: 42484090
+      Bullet 24x24 Free Part 2A_209: -1207142522
+      Bullet 24x24 Free Part 2A_21: 454968584
+      Bullet 24x24 Free Part 2A_210: 865812304
+      Bullet 24x24 Free Part 2A_211: -1050148623
+      Bullet 24x24 Free Part 2A_212: 2057478216
+      Bullet 24x24 Free Part 2A_213: 1211082801
+      Bullet 24x24 Free Part 2A_214: 1869132675
+      Bullet 24x24 Free Part 2A_215: -1910314749
+      Bullet 24x24 Free Part 2A_216: 202106592
+      Bullet 24x24 Free Part 2A_217: 1717127907
+      Bullet 24x24 Free Part 2A_218: 391183447
+      Bullet 24x24 Free Part 2A_219: -1222899056
+      Bullet 24x24 Free Part 2A_22: -1188897978
+      Bullet 24x24 Free Part 2A_220: 291092398
+      Bullet 24x24 Free Part 2A_221: 1349415563
+      Bullet 24x24 Free Part 2A_222: -323578326
+      Bullet 24x24 Free Part 2A_223: 1510853347
+      Bullet 24x24 Free Part 2A_224: -1451059948
+      Bullet 24x24 Free Part 2A_225: -1678711850
+      Bullet 24x24 Free Part 2A_226: -29051263
+      Bullet 24x24 Free Part 2A_227: 411166369
+      Bullet 24x24 Free Part 2A_228: -119181757
+      Bullet 24x24 Free Part 2A_229: -1036189242
+      Bullet 24x24 Free Part 2A_23: 992201719
+      Bullet 24x24 Free Part 2A_230: -1842095291
+      Bullet 24x24 Free Part 2A_231: 945574075
+      Bullet 24x24 Free Part 2A_232: -1922315153
+      Bullet 24x24 Free Part 2A_233: 1594739504
+      Bullet 24x24 Free Part 2A_234: -472754250
+      Bullet 24x24 Free Part 2A_235: -965322629
+      Bullet 24x24 Free Part 2A_236: 2040686729
+      Bullet 24x24 Free Part 2A_237: 10491626
+      Bullet 24x24 Free Part 2A_238: 540684657
+      Bullet 24x24 Free Part 2A_239: -1818588532
+      Bullet 24x24 Free Part 2A_24: -1540550991
+      Bullet 24x24 Free Part 2A_240: -1242535154
+      Bullet 24x24 Free Part 2A_241: -1524381582
+      Bullet 24x24 Free Part 2A_242: 1467402452
+      Bullet 24x24 Free Part 2A_243: -896050157
+      Bullet 24x24 Free Part 2A_244: -972011365
+      Bullet 24x24 Free Part 2A_245: -12307692
+      Bullet 24x24 Free Part 2A_246: 834204704
+      Bullet 24x24 Free Part 2A_247: 1266643894
+      Bullet 24x24 Free Part 2A_248: -1559931351
+      Bullet 24x24 Free Part 2A_249: -1310948207
+      Bullet 24x24 Free Part 2A_25: -2063667701
+      Bullet 24x24 Free Part 2A_250: 466099957
+      Bullet 24x24 Free Part 2A_251: -755986126
+      Bullet 24x24 Free Part 2A_252: -2014427541
+      Bullet 24x24 Free Part 2A_253: -380160906
+      Bullet 24x24 Free Part 2A_254: 715737598
+      Bullet 24x24 Free Part 2A_255: 1899963975
+      Bullet 24x24 Free Part 2A_256: -1023627041
+      Bullet 24x24 Free Part 2A_257: 1272195903
+      Bullet 24x24 Free Part 2A_258: 237631509
+      Bullet 24x24 Free Part 2A_259: -42322742
+      Bullet 24x24 Free Part 2A_26: 606734415
+      Bullet 24x24 Free Part 2A_260: 23938396
+      Bullet 24x24 Free Part 2A_261: -1580956453
+      Bullet 24x24 Free Part 2A_262: 340689492
+      Bullet 24x24 Free Part 2A_263: -314660075
+      Bullet 24x24 Free Part 2A_264: -1663343482
+      Bullet 24x24 Free Part 2A_265: 280205706
+      Bullet 24x24 Free Part 2A_266: -1355684788
+      Bullet 24x24 Free Part 2A_267: 2041832509
+      Bullet 24x24 Free Part 2A_268: 1312237887
+      Bullet 24x24 Free Part 2A_269: 1416322256
+      Bullet 24x24 Free Part 2A_27: 990745161
+      Bullet 24x24 Free Part 2A_270: 267744375
+      Bullet 24x24 Free Part 2A_271: 599868318
+      Bullet 24x24 Free Part 2A_272: 1219728990
+      Bullet 24x24 Free Part 2A_273: 1756537769
+      Bullet 24x24 Free Part 2A_274: -696558384
+      Bullet 24x24 Free Part 2A_275: -960770286
+      Bullet 24x24 Free Part 2A_276: -1221759515
+      Bullet 24x24 Free Part 2A_277: -2118762201
+      Bullet 24x24 Free Part 2A_278: 1615003140
+      Bullet 24x24 Free Part 2A_279: 1932887424
+      Bullet 24x24 Free Part 2A_28: -2062779121
+      Bullet 24x24 Free Part 2A_280: 2052376027
+      Bullet 24x24 Free Part 2A_281: 1631278764
+      Bullet 24x24 Free Part 2A_282: 295540792
+      Bullet 24x24 Free Part 2A_283: -1044985231
+      Bullet 24x24 Free Part 2A_284: -1402536730
+      Bullet 24x24 Free Part 2A_285: 1848331432
+      Bullet 24x24 Free Part 2A_286: -757554161
+      Bullet 24x24 Free Part 2A_287: -494208052
+      Bullet 24x24 Free Part 2A_288: 1189181892
+      Bullet 24x24 Free Part 2A_289: 516701543
+      Bullet 24x24 Free Part 2A_29: -1601244689
+      Bullet 24x24 Free Part 2A_290: -1844203401
+      Bullet 24x24 Free Part 2A_291: 557554196
+      Bullet 24x24 Free Part 2A_292: 947761479
+      Bullet 24x24 Free Part 2A_293: 1375063089
+      Bullet 24x24 Free Part 2A_294: 1224235839
+      Bullet 24x24 Free Part 2A_295: 1165931342
+      Bullet 24x24 Free Part 2A_296: 1020743431
+      Bullet 24x24 Free Part 2A_297: -425425692
+      Bullet 24x24 Free Part 2A_298: 1267579844
+      Bullet 24x24 Free Part 2A_299: -130023250
+      Bullet 24x24 Free Part 2A_3: -1808392418
+      Bullet 24x24 Free Part 2A_30: -1771004229
+      Bullet 24x24 Free Part 2A_300: 1404094057
+      Bullet 24x24 Free Part 2A_301: -1539337862
+      Bullet 24x24 Free Part 2A_302: -334681912
+      Bullet 24x24 Free Part 2A_303: -698677232
+      Bullet 24x24 Free Part 2A_304: 2085061264
+      Bullet 24x24 Free Part 2A_305: 667062487
+      Bullet 24x24 Free Part 2A_306: 1106928056
+      Bullet 24x24 Free Part 2A_307: 1171743121
+      Bullet 24x24 Free Part 2A_308: -161504192
+      Bullet 24x24 Free Part 2A_309: 1245604694
+      Bullet 24x24 Free Part 2A_31: 291502637
+      Bullet 24x24 Free Part 2A_310: 1774681828
+      Bullet 24x24 Free Part 2A_311: -1019922415
+      Bullet 24x24 Free Part 2A_312: -447325639
+      Bullet 24x24 Free Part 2A_313: 14463392
+      Bullet 24x24 Free Part 2A_314: -2053431892
+      Bullet 24x24 Free Part 2A_315: -1308773789
+      Bullet 24x24 Free Part 2A_316: 1679430328
+      Bullet 24x24 Free Part 2A_317: 1219737118
+      Bullet 24x24 Free Part 2A_318: -1423977095
+      Bullet 24x24 Free Part 2A_319: -1522682209
+      Bullet 24x24 Free Part 2A_32: 1776074772
+      Bullet 24x24 Free Part 2A_320: -17885628
+      Bullet 24x24 Free Part 2A_321: -358031415
+      Bullet 24x24 Free Part 2A_322: 11051223
+      Bullet 24x24 Free Part 2A_323: 414666783
+      Bullet 24x24 Free Part 2A_324: -289865448
+      Bullet 24x24 Free Part 2A_325: -80207564
+      Bullet 24x24 Free Part 2A_326: -321378557
+      Bullet 24x24 Free Part 2A_327: -2096826368
+      Bullet 24x24 Free Part 2A_328: 1829610946
+      Bullet 24x24 Free Part 2A_329: 414826076
+      Bullet 24x24 Free Part 2A_33: 1142202391
+      Bullet 24x24 Free Part 2A_330: 1627600181
+      Bullet 24x24 Free Part 2A_331: -241951891
+      Bullet 24x24 Free Part 2A_332: -2042671602
+      Bullet 24x24 Free Part 2A_333: -321361650
+      Bullet 24x24 Free Part 2A_334: 3209722
+      Bullet 24x24 Free Part 2A_335: 847141753
+      Bullet 24x24 Free Part 2A_336: 1565384121
+      Bullet 24x24 Free Part 2A_337: 1340870498
+      Bullet 24x24 Free Part 2A_338: -427426707
+      Bullet 24x24 Free Part 2A_339: 637801093
+      Bullet 24x24 Free Part 2A_34: -896149662
+      Bullet 24x24 Free Part 2A_340: 930818083
+      Bullet 24x24 Free Part 2A_341: -1588964999
+      Bullet 24x24 Free Part 2A_342: -355256759
+      Bullet 24x24 Free Part 2A_343: 213587609
+      Bullet 24x24 Free Part 2A_344: -1127284198
+      Bullet 24x24 Free Part 2A_345: 1312494633
+      Bullet 24x24 Free Part 2A_346: -1345919983
+      Bullet 24x24 Free Part 2A_347: 872208426
+      Bullet 24x24 Free Part 2A_348: -195800769
+      Bullet 24x24 Free Part 2A_349: 10325161
+      Bullet 24x24 Free Part 2A_35: 1010336185
+      Bullet 24x24 Free Part 2A_350: -888797017
+      Bullet 24x24 Free Part 2A_36: 61484217
+      Bullet 24x24 Free Part 2A_37: 1556273781
+      Bullet 24x24 Free Part 2A_38: -1674674634
+      Bullet 24x24 Free Part 2A_39: -122346562
+      Bullet 24x24 Free Part 2A_4: 1639802390
+      Bullet 24x24 Free Part 2A_40: -213625070
+      Bullet 24x24 Free Part 2A_41: 1441563780
+      Bullet 24x24 Free Part 2A_42: 1436402488
+      Bullet 24x24 Free Part 2A_43: -393827952
+      Bullet 24x24 Free Part 2A_44: -936856140
+      Bullet 24x24 Free Part 2A_45: 1965150657
+      Bullet 24x24 Free Part 2A_46: 1363483152
+      Bullet 24x24 Free Part 2A_47: -1039218932
+      Bullet 24x24 Free Part 2A_48: -1213664962
+      Bullet 24x24 Free Part 2A_49: -494737886
+      Bullet 24x24 Free Part 2A_5: -1364579358
+      Bullet 24x24 Free Part 2A_50: -844329361
+      Bullet 24x24 Free Part 2A_51: 2038005279
+      Bullet 24x24 Free Part 2A_52: -284752564
+      Bullet 24x24 Free Part 2A_53: 786568919
+      Bullet 24x24 Free Part 2A_54: -852588618
+      Bullet 24x24 Free Part 2A_55: -327074926
+      Bullet 24x24 Free Part 2A_56: 1813804783
+      Bullet 24x24 Free Part 2A_57: -741879058
+      Bullet 24x24 Free Part 2A_58: -2107553926
+      Bullet 24x24 Free Part 2A_59: 1062810261
+      Bullet 24x24 Free Part 2A_6: -954456348
+      Bullet 24x24 Free Part 2A_60: 742644032
+      Bullet 24x24 Free Part 2A_61: 1156888045
+      Bullet 24x24 Free Part 2A_62: 142484097
+      Bullet 24x24 Free Part 2A_63: -581743471
+      Bullet 24x24 Free Part 2A_64: 364694884
+      Bullet 24x24 Free Part 2A_65: 1584288217
+      Bullet 24x24 Free Part 2A_66: -310188144
+      Bullet 24x24 Free Part 2A_67: 47630637
+      Bullet 24x24 Free Part 2A_68: 1165971223
+      Bullet 24x24 Free Part 2A_69: -838711044
+      Bullet 24x24 Free Part 2A_7: -1218500500
+      Bullet 24x24 Free Part 2A_70: 182502215
+      Bullet 24x24 Free Part 2A_71: -1870259118
+      Bullet 24x24 Free Part 2A_72: 171633296
+      Bullet 24x24 Free Part 2A_73: -1769152906
+      Bullet 24x24 Free Part 2A_74: -1256818137
+      Bullet 24x24 Free Part 2A_75: 686871647
+      Bullet 24x24 Free Part 2A_76: -481014214
+      Bullet 24x24 Free Part 2A_77: -1785011202
+      Bullet 24x24 Free Part 2A_78: -544745619
+      Bullet 24x24 Free Part 2A_79: -1476970250
+      Bullet 24x24 Free Part 2A_8: 116623966
+      Bullet 24x24 Free Part 2A_80: -715039730
+      Bullet 24x24 Free Part 2A_81: -2101610316
+      Bullet 24x24 Free Part 2A_82: -41092427
+      Bullet 24x24 Free Part 2A_83: -1445781194
+      Bullet 24x24 Free Part 2A_84: 1951172235
+      Bullet 24x24 Free Part 2A_85: -1143411190
+      Bullet 24x24 Free Part 2A_86: 1259056461
+      Bullet 24x24 Free Part 2A_87: -1644141461
+      Bullet 24x24 Free Part 2A_88: -1078800465
+      Bullet 24x24 Free Part 2A_89: -755566373
+      Bullet 24x24 Free Part 2A_9: 737345530
+      Bullet 24x24 Free Part 2A_90: 1947866600
+      Bullet 24x24 Free Part 2A_91: 1418311764
+      Bullet 24x24 Free Part 2A_92: 1271468544
+      Bullet 24x24 Free Part 2A_93: 1471121397
+      Bullet 24x24 Free Part 2A_94: 1867027340
+      Bullet 24x24 Free Part 2A_95: -1994713761
+      Bullet 24x24 Free Part 2A_96: 219649347
+      Bullet 24x24 Free Part 2A_97: -1106601876
+      Bullet 24x24 Free Part 2A_98: 1070783460
+      Bullet 24x24 Free Part 2A_99: 1334647735
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
